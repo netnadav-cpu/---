@@ -1,0 +1,8 @@
+{
+  "name": "Bizibrand - Client Portal",
+  "description": "A comprehensive service request management system for digital agencies, featuring AI-powered pricing, image/video generation for mockups, and a real-time voice assistant.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
